@@ -1,0 +1,366 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f2e6ff;
+  padding: 10px 30px;
+}
+
+.logo {
+  font-size: 22px;
+  max-height: fit-content;
+  font-weight: bold;
+  color: #8667F2;
+  text-decoration: none;
+  font-family: Irish Grover;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.logo span {
+  color: #c56cf0;
+  transition: color 0.3s ease;
+}
+
+.logo:hover {
+  color: #654ac6;
+  transform: scale(1.05);
+}
+
+.logo:hover span {
+  color: #a05ce0;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+nav a:hover {
+  color: #8667F2;
+  border-bottom: 2px solid #8667F2;
+}
+
+nav a.active {
+  color: #8667F2;
+  font-weight: bold;
+}
+
+
+.hostels a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.hero-text h1 {
+  color: #063c09;
+  font-size: xx-large;
+}
+
+
+.hero {
+  position: relative;
+  height: 400px;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    linear-gradient(rgba(167, 173, 77, 0.5), rgba(235, 157, 109, 0.5)),  /* transparent dark layer */
+    url('../images/s3.jpg') no-repeat center center/cover;
+  /* filter: blur(1px); */
+  z-index: 0;
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  padding-top: 100px;
+  
+}
+
+.hero-text span {
+  color: #3a006f;
+}
+
+.hero-text p {
+  color: #f2f7f6;
+  font-style: italic;
+  font-weight: bolder;
+}
+
+button {
+  width: 200px;
+  background-color: #8667F2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 55px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bolder;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #654ac6;
+}
+
+/* ===== Updated Search Box CSS ===== */
+.search-box {
+  position: relative;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+  background: transparent;  /* transparent background */
+  padding: 0;              /* remove padding for cleaner line */
+  border-radius: 0;        /* no rounding */
+  max-width: 720px;
+  align-items: center;
+  z-index: 10;
+  flex-wrap: nowrap;       /* prevent wrapping, keep in one line */
+}
+
+.location-input {
+  position: relative;
+  flex: 1 1 auto;
+  max-width: 220px;
+  
+}
+
+.location-input input {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  box-sizing: border-box;
+  font-weight: 500;
+  color: #333;
+  background: rgb(255, 255, 255); /* slight transparent white bg */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.location-input input::placeholder {
+  color: #ccc;
+}
+
+.location-input input:focus {
+  outline: none;
+  border-color: #8667F2;
+  box-shadow: 0 0 8px rgba(134, 103, 242, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.location-input i {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  color: #8667F2;
+  font-size: 16px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.search-box select {
+  flex: 0 0 140px;
+  padding: 12px 15px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1.5px solid #ccc;
+  cursor: pointer;
+  font-weight: 500;
+  background: rgb(255, 255, 255); /* transparent */
+  color: #333;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.search-box select:focus {
+  outline: none;
+  border-color: #8667F2;
+  box-shadow: 0 0 8px rgba(134, 103, 242, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.search-btn {
+  bottom: 25px;
+  flex: 0 0 140px;
+  background-color: #8667F2;
+  color: white;
+  border: none;
+  padding: 12px 0;
+  border-radius: 55px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bolder;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #654ac6;
+}
+
+.search-btn i {
+  font-size: 18px;
+  margin-left: 5px;
+}
+
+/* Featured Hostels */
+.featured {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffffff;
+}
+
+.featured h2 {
+  font-size: 32px;
+  color: #0d0d0e;
+  margin-bottom: 30px;
+}
+
+.hostels {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.hostel-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 240px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hostel-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.hostel-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.hostel-card h3 {
+  font-size: 20px;
+  color: #303031;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hostel-card p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+}
+
+/* About Section */
+.about {
+  padding: 40px 20px;
+  background: #f2e6ff;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.about-image {
+  flex: 1;
+  max-width: 400px;
+  margin-right: 100px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+  flex: 1;
+  max-width: 500px;
+}
+
+.about-text h3 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-text {
+    font-size: 26px;
+  }
+
+  .hostels {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hostel-card {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}
+
+/* Responsive for Search Box */
+@media (max-width: 480px) {
+  .search-box {
+    flex-direction: column;
+    padding: 15px;
+    max-width: 90%;
+  }
+
+  .location-input,
+  .search-box select,
+  .search-btn {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

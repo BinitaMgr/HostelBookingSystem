@@ -1,0 +1,125 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  padding: 80px;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.form-group {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 200;
+  color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 15px;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+  border-color: #a05ce0;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.full-width {
+  flex: 1 1 100%;
+}
+
+button {
+  padding: 12px 30px;
+  background-color: #a05ce0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: #8667F2;
+}
+
+.error, .success {
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.error {
+  background-color: #ffd6d6;
+  color: #a00;
+}
+
+.success {
+  background-color: #d6ffd6;
+  color: #080;
+}
+
+.profile-picture {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #a05ce0;
+  cursor: pointer;
+  display: inline-block;
+}
+
+/* Hide the actual file input */
+#profile_picture {
+  display: none;
+}
+
+/* Responsive for small screens */
+@media (max-width: 480px) {
+  body {
+    padding: 30px 15px;
+  }
+  .form-group {
+    flex: 1 1 100%;
+  }
+}

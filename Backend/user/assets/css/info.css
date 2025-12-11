@@ -1,0 +1,359 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f2e6ff;
+  padding: 10px 30px;
+}
+
+.logo {
+  font-size: 22px;
+  max-height: fit-content;
+  font-weight: bold;
+  color: #8667F2;
+  text-decoration: none;
+  /* color: inherit; */
+  font-family: Irish Grover;
+  cursor: pointer; /* Makes it clear it's interactive */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.logo span {
+  color: #c56cf0;
+  transition: color 0.3s ease;
+}
+
+.logo:hover {
+  color: #654ac6; /* Slightly darker or playful color */
+  transform: scale(1.05); /* Slight grow effect */
+}
+
+.logo:hover span {
+  color: #a05ce0;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+nav a:hover {
+  color: #8667F2; /* Change to your theme color */
+  border-bottom: 2px solid #8667F2; /* Optional underline effect */
+}
+
+nav a.active {
+  color: #8667F2; /* Highlighted color */
+  font-weight: bold;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  gap: 30px;
+}
+
+/* Image Section */
+.top-section .images {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.top-section .images img {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.top-section h2 {
+  margin: 10px 0 5px;
+}
+
+.room-info {
+  font-size: 14px;
+  color: #555;
+}
+
+.description {
+  margin-top: 10px;
+}
+
+/* Info Section Layout */
+.info-section-wrapper {
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+}
+
+/* Left-side and Right-side box styles */
+.left-side,
+.right-side {
+  flex: 1;
+  min-height: 400px;
+}
+
+/* Room Amenities */
+.amenities {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 20px;
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.amenities li {
+  background: #f2f2f2;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap:15px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+
+}
+.amenities li i {
+  margin-top: 3px; /* Aligns icon vertically with text */
+  color: #333;
+  min-width: 10px;
+  gap: 8px;
+}
+
+/* Hostel Rules */
+.rules {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.rules li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.rules li i {
+  margin-top: 3px; /* Aligns icon vertically with text */
+  color: #333;
+  min-width: 20px;
+}
+
+
+/* Right-side panel */
+.right-side {
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+/* Price Section */
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.price span {
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.checkin-out h4 {
+  margin: 10px 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #4b4b4b;
+}
+
+/* Date Container */
+.date-container {
+  position: relative;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.date-container input {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Book Button */
+.book-contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.book-contact-row .book-btn {
+    background-color: #28a745;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 18px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    flex: 1;
+    max-width: 40%;
+}
+
+.book-contact-row .book-btn:hover {
+    background-color: #218838;
+}
+
+.contact-info-box-inline {
+    font-size: 16px;
+    color: #0a0a0a;
+    background-color: #a289fb;
+    border: 1px solid #ccc;
+    padding: 12px 30px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex: 1;
+    max-width: 40%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+
+.contact-info-box-inline i {
+    color: #171717;
+    font-size: 18px;
+}
+.contact-info-box-inline:hover {
+    background-color: #6943f4;
+}
+
+/* Contact Box */
+.contact-box {
+  background: #e5d1fb;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.contact-box p {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contact-box strong {
+  font-size: 20px;
+  color: #222;
+}
+
+
+
+
+
+/* Reviews Section */
+.reviews-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+}
+
+.review-card {
+  background: #c9def1;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+/* Comment Box */
+.comment-box {
+  margin-top: 20px;
+}
+
+.comment-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.comment-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Submit Review Button */
+.comment-box button {
+  background-color: #8667F2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.comment-box button:hover {
+  background-color: #7558db;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .info-section-wrapper {
+    flex-direction: column;
+  }
+
+  .right-side {
+    padding: 15px;
+  }
+
+  .price {
+    font-size: 18px;
+  }
+
+  .book-btn {
+    font-size: 16px;
+    width: 100%;
+  }
+}

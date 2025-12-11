@@ -1,0 +1,178 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  padding: 80px;
+}
+
+.form-container, .profile-container {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.form-group {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 200;
+}
+
+input, select, textarea {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.full-width {
+  flex: 1 1 100%;
+  text-align: center;
+}
+
+button {
+  padding: 10px 30px;
+  background-color: #a05ce0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #8667F2;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #a05ce0;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.login-link a:hover {
+  color: #8667F2;
+}
+
+/* Profile-specific styles */
+.profile-picture {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #a05ce0;
+  margin: 0 auto 20px auto;
+  display: block;
+}
+
+.profile-container dl {
+  margin: 0;
+}
+
+.profile-container dt {
+  font-weight: 600;
+  margin-top: 15px;
+  color: #444;
+}
+
+.profile-container dd {
+  margin: 4px 0 0 0;
+  color: #666;
+  white-space: pre-wrap;
+}
+
+.profile-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.edit-link {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.edit-link a {
+  display: inline-block;
+  background-color: #a05ce0;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+.two-column {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 40px; /* row-gap column-gap */
+}
+
+.two-column dt {
+  font-weight: 600;
+  color: #444;
+  margin-top: 0;
+}
+
+.two-column dd {
+  margin: 4px 0 15px 0;
+  color: #666;
+  white-space: pre-wrap;
+}
+
+.edit-link a:hover {
+  background-color: #8667F2;
+}
+
+/* Error & success messages */
+.error, .success {
+  text-align: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.error {
+  background-color: #ffd6d6;
+  color: #a00;
+}
+
+.success {
+  background-color: #d6ffd6;
+  color: #080;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  body {
+    padding: 30px 15px;
+  }
+  .form-group {
+    flex: 1 1 100%;
+  }
+}
